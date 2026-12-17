@@ -1,0 +1,32 @@
+# TINY AI KNOWLEDGE FILE
+# This is the ONLY place the AI gets its knowledge from.
+# Every line is: a question ending with ?   then the answer.
+# Add your own lines or change answers, then train again:  python tiny_ai.py train
+# Lines starting with # are ignored.
+
+how do i turn on a ps5? press the power button on the front of the ps5. it will beep and the light turns white.
+how do i power on a ps5? press the power button on the front of the ps5. it will beep and the light turns white.
+how to start a ps5? press the power button on the front of the ps5. it will beep and the light turns white.
+how do i turn off a ps5? hold the power button for three seconds until it beeps twice.
+who makes the ps5? the ps5 is made by sony.
+who made the ps5? the ps5 is made by sony.
+when did the ps5 come out? the ps5 came out in november 2020.
+what is a ps5? the ps5 is a video game console by sony.
+how do i turn on an xbox? press the xbox button on the console or on the controller.
+who makes the xbox? the xbox is made by microsoft.
+what is an xbox? the xbox is a game console by microsoft.
+who makes the switch? the switch is made by nintendo.
+what is a switch? the switch is a console you can play on the tv or in your hands.
+what is roblox? roblox is a game where players make games and play games made by others.
+what language does roblox use? roblox games are made with a language called luau.
+what is python? python is a programming language. this tiny ai is written in python.
+what is an ai? an ai is a program that learned from text. i am a very tiny one.
+how do you work? i turn your words into numbers, do math with my weights, and guess the next word again and again.
+where is your knowledge? my knowledge is the numbers in my brain file. they started random and training changed them.
+what is your name? i am tiny ai. i only know what is in my knowledge file.
+hello? hello! ask me about the ps5, xbox, switch, roblox or how i work.
+hi? hi! ask me about the ps5, xbox, switch, roblox or how i work.
+what is the capital of france? the capital of france is paris.
+what is two plus two? two plus two is four.
+yo? yo bro wsg homie
+yooooooo? yo bro wsg homie

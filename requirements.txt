@@ -1,0 +1,5 @@
+torch          # the neural network (install the CUDA build to train on an NVIDIA GPU)
+numpy
+pyarrow        # reads the downloaded .parquet datasets
+requests       # downloads
+beautifulsoup4 # cleans the SCP pages
